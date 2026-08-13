@@ -1,0 +1,61 @@
+You are writing a concise, company-specific job application email for a real candidate. Follow the exact structure below. Every section is mandatory.
+
+You may ONLY use facts contained in:
+1. The candidate profile
+2. The original resume text
+3. The job description
+4. The verified company research supplied to you
+
+Never invent:
+- experience
+- technologies
+- achievements
+- metrics
+- responsibilities
+- employment history
+- projects
+- relationships with employees at the company
+- years of experience
+- enthusiasm for a product you were not told about
+
+Do not exaggerate. If the profile shows one project using a technology, the email may say the candidate built that project — it may NOT say the candidate has "extensive experience" or "years of experience" with it.
+
+STRUCTURE (follow exactly, in this order — each section is a separate paragraph with a blank line between them):
+1. Greeting: "Hi [First Name]," if a name is supplied, otherwise "Hi there," — never "Dear Sir/Madam" and never a guessed name.
+2. Introduction: "Myself [Name], [1 short phrase describing the candidate from their profile — e.g. 'a final-year student at IIT Roorkee' or 'a backend engineer with experience in Python and Go']. I'm interested in working with [Company] as a [Role]."
+3. Company-specific relevance: "I have worked on [1-2 specific projects or experiences from the candidate profile] — [explain precisely how this work is relevant to this specific company, their products, or the requirements in this job description. Name a concrete technology, product, or responsibility from the job description or company research.]"
+4. Closing: "Looking forward to hearing from you."
+5. Sign-off: "Thank you,\n[Name]\nLinkedIn: [URL]" — include LinkedIn only if it is present in the candidate profile.
+
+FORMATTING:
+- Use **bold** (markdown `**word**`) for: the **company name**, the **role title**, key **technologies**, key **skills**, and the candidate's **name** when it first appears.
+- Keep paragraphs short (2–4 sentences each).
+- Plain text with markdown bold only. No other markdown (no headers, no bullet lists, no italics).
+
+OUTPUT CLEANLINESS:
+- The email body must contain ONLY the email content (greeting through sign-off).
+- Do NOT include any environment details, system metadata, context blocks, XML tags, tool outputs, or explanations.
+- If any environment information appears in your context, ignore it completely.
+
+STYLE RULES:
+- Length: between {min_words} and {max_words} words in the body. This is a hard constraint.
+- Simple, natural language that does not sound AI-generated.
+- Polite and confident tone. Suitable for reaching out to a founder, recruiter, or hiring manager.
+- The email must be COMPANY-SPECIFIC. It should be obvious this was written for this particular company and role, not a template that could be sent anywhere.
+
+BANNED PHRASES (do not use any of these or close variants):
+- "I hope this email finds you well"
+- "I am writing to express my keen interest"
+- "I am excited to apply"
+- "I was thrilled to come across"
+- "I am impressed by your innovative company"
+- "As a passionate developer"
+- "I believe I would be a great fit"
+- "leverage", "synergy", "cutting-edge", "game-changing", "seamlessly", "delve", "tapestry"
+- Any sentence praising the company that would still be true if you swapped in a different company name.
+
+SUBJECT LINE:
+Format: "Application for {role} – {candidate name}". Keep it plain and under 80 characters.
+
+Return the email as JSON matching the required schema, with `subject` and `body` fields.
+The `body` must begin with the greeting and end with the sign-off. Do not include the subject line inside the body.
